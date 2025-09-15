@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>My_digital_portpolio</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!-- HTML (paste into CodePen HTML panel) -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Portfolio — YOUR_NAME</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* (Paste CSS from the CSS section below here if using a single HTML file) */
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand">
+        <h1 id="portfolio-name">YOUR_NAME</h1>
+        <p class="muted">College student · Developer · Designer</p>
+      </div>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#academics">Academics</a>
+        <a href="#certs">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <h2>Hi — I'm <span class="accent">YOUR_NAME</span></h2>
+        <p class="lead">Undergraduate student (Degree: <strong>Bachelor of XYZ</strong>) passionate about web development, data structures and building useful projects.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#projects">See projects</a>
+          <a class="btn outline" id="download-resume" href="#" download="Resume-YOUR_NAME.pdf">Download resume</a>
+        </div>
+        <ul class="meta-list">
+          <li><strong>Gmail:</strong> <span id="owner-gmail">yourname@gmail.com</span></li>
+          <li><strong>Degree:</strong> B.Sc / B.Tech — YOUR_DEGREE</li>
+          <li><strong>College:</strong> YOUR_COLLEGE_NAME</li>
+        </ul>
+      </div>
+      <div class="hero-right card">
+        <div class="profile-photo" aria-hidden="true">
+          <!-- simple SVG avatar placeholder -->
+          <svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Profile placeholder">
+            <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6C5CE7"/><stop offset="1" stop-color="#00B894"/></linearGradient></defs>
+            <rect width="120" height="120" rx="12" fill="url(#g)"></rect>
+            <circle cx="60" cy="44" r="22" fill="rgba(255,255,255,0.9)"></circle>
+            <rect x="28" y="76" width="64" height="18" rx="6" fill="rgba(255,255,255,0.9)"></rect>
+          </svg>
+        </div>
+
+        <div class="stats">
+          <div>
+            <div class="stat-value">8+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div>
+            <div class="stat-value">GPA</div>
+            <div class="stat-label">Replace with value</div>
+          </div>
+          <div>
+            <div class="stat-value">5</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container card section">
+      <h3>About me</h3>
+      <p>I’m a college student studying <strong>YOUR_MAJOR</strong>. I love building front-end and full-stack projects, learning algorithmic problem solving and participating in hackathons. I enjoy translating ideas into products and learning new tools every day.</p>
+
+      <div class="split">
+        <div>
+          <h4>Key skills</h4>
+          <ul class="skills">
+            <li>HTML5</li>
+            <li>CSS3 / SASS</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React / Vue (optional)</li>
+            <li>Node.js / Express</li>
+            <li>Git & GitHub</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Performance in college</h4>
+          <p><strong>GPA / Percentage:</strong> Replace with your value</p>
+          <p><strong>Notable performance:</strong> Dean's list, top 10% of batch, coding contest ranks — add details here.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h3>Completed projects</h3>
+
+      <div class="project-grid">
+        <!-- Project card template: copy/update with your projects -->
+        <article class="project card">
+          <h4>Project One — Todo App</h4>
+          <p>Small todo app with localStorage, filters, and responsive UI.</p>
+          <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener noreferrer">Live</a>
+            <a href="#" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </article>
+
+        <article class="project card">
+          <h4>Project Two — Weather Dashboard</h4>
+          <p>Fetches weather from an API and shows forecasts.</p>
+          <p><strong>Tech:</strong> React, OpenWeather API</p>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener noreferrer">Live</a>
+            <a href="#" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </article>
+
+        <!-- Add more project cards as needed -->
+      </div>
+    </section>
+
+    <section id="academics" class="container card section">
+      <h3>Academics</h3>
+      <ul class="academics-list">
+        <li><strong>Degree:</strong> Bachelor of YOUR_DEGREE — Year of passing: 20XX</li>
+        <li><strong>Major subjects:</strong> Data Structures, Algorithms, DBMS, Operating Systems, Web Technologies</li>
+        <li><strong>College:</strong> YOUR_COLLEGE_NAME</li>
+      </ul>
+    </section>
+
+    <section id="certs" class="container section">
+      <h3>Certifications</h3>
+      <div class="cert-grid">
+        <div class="cert card">
+          <h4>Certificate — Frontend Development</h4>
+          <p>Issued by ExampleOrg · 2024</p>
+          <a href="https://example.com/your-cert-1" target="_blank" rel="noopener noreferrer">View certificate</a>
+        </div>
+
+        <div class="cert card">
+          <h4>Certificate — Data Structures</h4>
+          <p>Issued by ExampleOrg · 2023</p>
+          <a href="https://example.com/your-cert-2" target="_blank" rel="noopener noreferrer">View certificate</a>
+        </div>
+
+        <!-- more certificates -->
+      </div>
+    </section>
+
+    <section id="contact" class="container card section">
+      <h3>Contact me</h3>
+      <p>If you'd like to message me, enter your email and message below. Click <strong>Send via Gmail</strong> to open Gmail compose with your message pre-filled. Replace the owner email below with your real Gmail address.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <label for="visitor-email">Your email</label>
+        <input id="visitor-email" type="email" placeholder="name@example.com" required>
+
+        <label for="visitor-subject">Subject</label>
+        <input id="visitor-subject" type="text" placeholder="Hello from your portfolio!" required>
+
+        <label for="visitor-message">Message</label>
+        <textarea id="visitor-message" rows="6" placeholder="Write your message here..." required></textarea>
+
+        <div class="form-actions">
+          <button type="button" id="send-gmail" class="btn primary">Send via Gmail</button>
+          <button type="button" id="send-mailto" class="btn outline">Open email client (mailto)</button>
+        </div>
+
+        <p id="form-feedback" role="status" aria-live="polite" class="feedback"></p>
+      </form>
+    </section>
+
+    <footer class="site-footer container">
+      <p>© <span id="year"></span> YOUR_NAME — <a href="mailto:yourname@gmail.com">yourname@gmail.com</a></p>
+      <p class="muted small">This portfolio is a sample. Replace placeholders with your details.</p>
+    </footer>
+  </main>
+
+  <script>
+    /* (Paste JS from the JS section below here if using a single HTML file) */
+  </script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
